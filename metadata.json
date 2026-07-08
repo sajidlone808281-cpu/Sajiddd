@@ -1,0 +1,6 @@
+{
+  "name": "Billionaire Empire",
+  "description": "An offline idle business tycoon simulator where you build businesses, invest in stocks, crypto, real estate, manage a bank, buy luxury items, and become a multi-billionaire.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
